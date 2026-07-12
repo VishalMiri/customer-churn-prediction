@@ -1,0 +1,32 @@
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Streamlit Cache
+.streamlit/
+
+# Model Cache
+*.joblib
+
+# Large Data Files (optional)
+data/raw/
+
+# SQLite WAL files
+*.db-wal
+*.db-shm
