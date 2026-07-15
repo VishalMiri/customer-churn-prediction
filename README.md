@@ -4,6 +4,12 @@ An end-to-end Machine Learning project that predicts whether a telecom customer 
 
 ---
 
+## Live Demo
+
+https://customer-churn-prediction-vishal.streamlit.app
+
+---
+
 ## 📌 Project Overview
 
 Customer churn is one of the biggest challenges for subscription-based businesses. Retaining existing customers is often more cost-effective than acquiring new ones.
@@ -198,8 +204,7 @@ streamlit run app.py
 
 **Vishal Miri**
 
-B.Tech – Metallurgical & Materials Engineering  
-National Institute of Technology Tiruchirappalli (NIT Trichy)
+B.Tech – MME - NIT Trichy
 
 Interested in:
 - Data Analytics
